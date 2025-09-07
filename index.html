@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ONFIRMA+ · Juventud & IA — Madrid</title>
+
+  <!-- Tailwind CSS desde CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Metadatos visuales -->
+  <meta name="description" content="Taller y comunidad para jóvenes de Madrid: aprender a usar IA, detectar desinformación y crear proyectos con impacto local." />
+
+  <style>
+    /* Estilos adicionales para efectos y fondos combinados */
+    .hero-bg {
+      background-image:
+        linear-gradient(135deg, rgba(14,165,233,0.18), rgba(99,102,241,0.14)),
+        url("https://www.freepik.com/free-photo/hand-that-plays-smartphone-is-written-with-white-chalk-his-hand-draw-concept_6170405.htm#fromView=search&page=1&position=16&uuid=95b6d0c9-8248-4d9f-be7a-2c5f1b365e31&query=imagenes+de+verificaci%C3%B3n+check");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+    .decor-1 {
+      background-image: url("https://www.freepik.com/free-photo/collage-customer-experience-concept_25053715.htm#fromView=search&page=2&position=41&uuid=95b6d0c9-8248-4d9f-be7a-2c5f1b365e31&query=imagenes+de+verificaci%C3%B3n+check");
+      background-size: cover;
+      background-position: center;
+    }
+    .decor-2 {
+      background-image: url("https://www.freepik.com/free-photo/standard-quality-control-collage_31278274.htm#fromView=search&page=3&position=35&uuid=95b6d0c9-8248-4d9f-be7a-2c5f1b365e31&query=imagenes+de+verificaci%C3%B3n+check");
+      background-size: cover;
+      background-position: center;
+    }
+
+    /* Efecto glass para tarjetas */
+    .glass {
+      background: rgba(255,255,255,0.6);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+    }
+
+    /* Pequeños ajustes responsivos */
+    @media (min-width: 1024px) {
+      .hero-text-max { max-width: 720px; }
+    }
+  </style>
+</head>
+<body class="antialiased text-slate-800 bg-gradient-to-b from-white via-slate-50 to-white">
+
+  <!-- NAV -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-sm shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-indigo-500 to-sky-400 flex items-center justify-center text-white font-bold shadow">
+            ON+
+          </div>
+          <div>
+            <a href="#" class="text-lg font-semibold">ONFIRMA+</a>
+            <div class="text-xs text-slate-500 -mt-0.5">Juventud · Madrid · Inteligencia Artificial</div>
+          </div>
+        </div>
+
+        <nav class="hidden md:flex items-center gap-6 text-sm">
+          <a href="#como-funciona" class="hover:text-indigo-600">Cómo funciona</a>
+          <a href="#beneficios" class="hover:text-indigo-600">Beneficios</a>
+          <a href="#casos" class="hover:text-indigo-600">Casos</a>
+          <a href="#recursos" class="hover:text-indigo-600">Recursos</a>
+          <a href="#contacto" class="font-medium text-indigo-600">Contacto</a>
+        </nav>
+
+        <div class="md:hidden">
+          <!-- botón simple para menú - no requiere JS complejo -->
+          <button onclick="document.getElementById('menu').classList.toggle('hidden')" class="p-2 rounded-md hover:bg-slate-100">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8h16M4 16h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- menú móvil -->
+      <div id="menu" class="md:hidden hidden pb-4">
+        <div class="flex flex-col gap-2">
+          <a href="#como-funciona" class="block px-2 py-2 rounded hover:bg-slate-100">Cómo funciona</a>
+          <a href="#beneficios" class="block px-2 py-2 rounded hover:bg-slate-100">Beneficios</a>
+          <a href="#casos" class="block px-2 py-2 rounded hover:bg-slate-100">Casos</a>
+          <a href="#recursos" class="block px-2 py-2 rounded hover:bg-slate-100">Recursos</a>
+          <a href="#contacto" class="block px-2 py-2 rounded hover:bg-slate-100">Contacto</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="pt-20">
+
+    <!-- HERO -->
+    <section class="hero-bg min-h-[72vh] flex items-center">
+      <div class="max-w-6xl mx-auto px-6 py-20">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+          <div class="hero-text-max">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-sm font-medium bg-white/60 glass border border-white/30">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+              Taller gratuito · Madrid
+            </span>
+
+            <h1 class="mt-6 text-4xl sm:text-5xl font-extrabold leading-tight">
+              Aprende IA, detecta bulos y crea impacto en tu barrio.
+            </h1>
+
+            <p class="mt-4 text-lg text-slate-700">
+              ONFIRMA+ conecta jóvenes de Madrid con herramientas prácticas de Inteligencia Artificial para verificar información, desarrollar ideas y proteger tu comunidad frente a la desinformación.
+            </p>
+
+            <div class="mt-6 flex flex-col sm:flex-row gap-3">
+              <a href="#como-funciona" class="inline-flex items-center justify-center px-5 py-3 rounded-md bg-indigo-600 text-white font-medium shadow hover:scale-[1.01]">
+                Únete al próximo taller
+              </a>
+              <a href="#recursos" class="inline-flex items-center justify-center px-5 py-3 rounded-md border border-slate-200 bg-white text-slate-700">
+                Recursos gratuitos
+              </a>
+            </div>
+
+            <div class="mt-6 text-sm text-slate-600">
+              Contacto: <a class="text-indigo-600 font-medium" href="mailto:info@onfirma+.com">info@onfirma+.com</a>
+            </div>
+          </div>
+
+          <!-- Tarjeta con visual y enlaces a imágenes proporcionadas -->
+          <div>
+            <div class="rounded-2xl overflow-hidden shadow-lg glass border border-white/30">
+              <div class="h-56 md:h-64 decor-1"></div>
+              <div class="p-5">
+                <h3 class="font-semibold text-lg">Material visual y ejemplos</h3>
+                <p class="mt-2 text-sm text-slate-600">Imágenes y collages que usamos para inspirar las actividades del taller.</p>
+
+                <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <a href="https://www.freepik.com/free-photo/hand-that-plays-smartphone-is-written-with-white-chalk-his-hand-draw-concept_6170405.htm#fromView=search&page=1&position=16&uuid=95b6d0c9-8248-4d9f-be7a-2c5f1b365e31&query=imagenes+de+verificaci%C3%B3n+check" target="_blank" class="p-3 rounded-md border border-slate-100 hover:shadow">
+                    <div class="text-xs font-medium">Imagen 1</div>
+                    <div class="text-xs text-slate-500 mt-1">Smartphone y verificación</div>
+                  </a>
+
+                  <a href="https://www.freepik.com/free-photo/collage-customer-experience-concept_25053715.htm#fromView=search&page=2&position=41&uuid=95b6d0c9-8248-4d9f-be7a-2c5f1b365e31&query=imagenes+de+verificaci%C3%B3n+check" target="_blank" class="p-3 rounded-md border border-slate-100 hover:shadow">
+                    <div class="text-xs font-medium">Imagen 2</div>
+                    <div class="text-xs text-slate-500 mt-1">Collage experiencia</div>
+                  </a>
+
+                  <a href="https://www.freepik.com/free-photo/standard-quality-control-collage_31278274.htm#fromView=search&page=3&position=35&uuid=95b6d0c9-8248-4d9f-be7a-2c5f1b365e31&query=imagenes+de+verificaci%C3%B3n+check" target="_blank" class="p-3 rounded-md border border-slate-100 hover:shadow">
+                    <div class="text-xs font-medium">Imagen 3</div>
+                    <div class="text-xs text-slate-500 mt-1">Control de calidad</div>
+                  </a>
+
+                  <div class="p-3 rounded-md border border-slate-100 flex items-center justify-center text-xs text-slate-500">
+                    <span>Usa estas imágenes como referencia y descarga desde Freepik.</span>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 1: CÓMO FUNCIONA -->
+    <section id="como-funciona" class="py-16">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="text-center">
+          <h2 class="text-3xl font-bold">Cómo funciona ONFIRMA+</h2>
+          <p class="mt-3 text-slate-600 max-w-2xl mx-auto">Un ciclo práctico en 4 pasos pensado para jóvenes: desde aprender a identificar bulos hasta crear un proyecto de IA con impacto en Madrid.</p>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 md:grid-cols-4 gap-6">
+          <div class="p-6 rounded-xl glass border border-white/30">
+            <div class="w-12 h-12 rounded-md bg-indigo-50 flex items-center justify-center text-indigo-600 mb-3">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3" />
+              </svg>
+            </div>
+            <h3 class="font-semibold">Aprende los fundamentos</h3>
+            <p class="mt-2 text-sm text-slate-600">Sesiones introductorias sobre IA, modelos básicos y ética para entender qué hace la tecnología y cómo nos influencia.</p>
+          </div>
+
+          <div class="p-6 rounded-xl glass border border-white/30">
+            <div class="w-12 h-12 rounded-md bg-indigo-50 flex items-center justify-center text-indigo-600 mb-3">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6" />
+              </svg>
+            </div>
+            <h3 class="font-semibold">Detecta desinformación</h3>
+            <p class="mt-2 text-sm text-slate-600">Métodos prácticos para verificar fuentes, analizar imágenes y comprobar contexto con herramientas accesibles.</p>
+          </div>
+
+          <div class="p-6 rounded-xl glass border border-white/30">
+            <div class="w-12 h-12 rounded-md bg-indigo-50 flex items-center justify-center text-indigo-600 mb-3">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7h18M3 12h18M3 17h18" />
+              </svg>
+            </div>
+            <h3 class="font-semibold">Crea tu proyecto</h3>
+            <p class="mt-2 text-sm text-slate-600">Talleres de co-creación: prototipa una campaña local, un bot de verificación o contenidos educativos.</p>
+          </div>
+
+          <div class="p-6 rounded-xl glass border border-white/30">
+            <div class="w-12 h-12 rounded-md bg-indigo-50 flex items-center justify-center text-indigo-600 mb-3">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 8h10M7 12h8m-8 4h6" />
+              </svg>
+            </div>
+            <h3 class="font-semibold">Comparte y difunde</h3>
+            <p class="mt-2 text-sm text-slate-600">Apoyamos la difusión de proyectos en tu barrio y facilitamos alianzas con centros educativos y asociaciones de Madrid.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 2: BENEFICIOS -->
+    <section id="beneficios" class="py-16 bg-gradient-to-b from-white to-slate-50">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+          <div>
+            <h2 class="text-3xl font-bold">Beneficios para ti</h2>
+            <p class="mt-3 text-slate-600">Qué ganas participando en ONFIRMA+ y cómo te prepara para el mundo digital.</p>
+
+            <ul class="mt-6 space-y-4">
+              <li class="flex items-start gap-3">
+                <div class="mt-1">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-indigo-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="font-semibold">Habilidades prácticas</div>
+                  <div class="text-sm text-slate-600">Sabrás usar herramientas de verificación y comprenderás cómo evaluar información en redes sociales.</div>
+                </div>
+              </li>
+
+              <li class="flex items-start gap-3">
+                <div class="mt-1">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-indigo-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2v4a3 3 0 006 0v-4c0-1.105-1.343-2-3-2z" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="font-semibold">Red local</div>
+                  <div class="text-sm text-slate-600">Conectarás con otros jóvenes de Madrid y con mentores que te ayudarán a escalar tus ideas.</div>
+                </div>
+              </li>
+
+              <li class="flex items-start gap-3">
+                <div class="mt-1">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-indigo-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7h18M3 12h18M3 17h18" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="font-semibold">Portafolio real</div>
+                  <div class="text-sm text-slate-600">Proyectos que podrás mostrar en tu CV o en redes para destacar tus habilidades digitales.</div>
+                </div>
+              </li>
+            </ul>
+
+            <div class="mt-6">
+              <a href="#casos" class="inline-flex items-center gap-2 px-4 py-2 rounded-md bg-indigo-600 text-white font-medium">
+                Ver casos reales
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <div class="rounded-2xl overflow-hidden shadow-lg">
+              <div class="h-72 decor-2"></div>
+              <div class="p-6 bg-white">
+                <h4 class="font-semibold">Ejemplo de impacto</h4>
+                <p class="mt-2 text-sm text-slate-600">Un grupo de jóvenes de un barrio de Madrid detectó y desacreditó una cadena de desinformación sobre un evento local, logrando que autoridades locales emitiesen una aclaración oficial.</p>
+                <div class="mt-4 text-xs text-slate-500">Imágenes: ver enlaces en la sección principal.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 3: CASOS / TESTIMONIOS -->
+    <section id="casos" class="py-16">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="text-center">
+          <h2 class="text-3xl font-bold">Casos y testimonios</h2>
+          <p class="mt-3 text-slate-600">Historias reales de participantes que aprendieron y actuaron en Madrid.</p>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+          <article class="p-6 rounded-xl glass border border-white/30">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-full bg-indigo-600 text-white flex items-center justify-center font-bold">M</div>
+              <div>
+                <div class="font-semibold">Marta, 21</div>
+                <div class="text-xs text-slate-500">Vallecas, Madrid</div>
+              </div>
+            </div>
+            <p class="mt-4 text-sm text-slate-600">"Aprendí a distinguir imágenes manipuladas y pude ayudar en la verificación de una noticia que circulaba en mi barrio."</p>
+          </article>
+
+          <article class="p-6 rounded-xl glass border border-white/30">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-full bg-indigo-600 text-white flex items-center justify-center font-bold">J</div>
+              <div>
+                <div class="font-semibold">Juán, 19</div>
+                <div class="text-xs text-slate-500">Moncloa, Madrid</div>
+              </div>
+            </div>
+            <p class="mt-4 text-sm text-slate-600">"Hicimos un prototipo de bot que ayuda a identificar fuentes dudosas. Fue genial ver cómo funcionaba en la práctica."</p>
+          </article>
+
+          <article class="p-6 rounded-xl glass border border-white/30">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-full bg-indigo-600 text-white flex items-center justify-center font-bold">A</div>
+              <div>
+                <div class="font-semibold">Alicia, 23</div>
+                <div class="text-xs text-slate-500">Centro, Madrid</div>
+              </div>
+            </div>
+            <p class="mt-4 text-sm text-slate-600">"Me gustó que todo estuviera explicado sin tecnicismos. Salí con ganas de crear contenido educativo para mi instituto."</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 4: RECURSOS -->
+    <section id="recursos" class="py-16 bg-slate-50">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="text-center">
+          <h2 class="text-3xl font-bold">Recursos gratuitos</h2>
+          <p class="mt-3 text-slate-600">Guías, checklist y material descargable para verificar información y empezar con proyectos de IA.</p>
+        </div>
+
+        <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="p-5 rounded-xl bg-white shadow">
+            <h4 class="font-semibold">Checklist rápido</h4>
+            <p class="mt-2 text-sm text-slate-600">Pasos para verificar una noticia: origen, fecha, autor, imágenes y fuentes.</p>
+            <a class="mt-4 inline-block text-sm text-indigo-600 font-medium" href="#contacto">Solicitar checklist</a>
+          </div>
+
+          <div class="p-5 rounded-xl bg-white shadow">
+            <h4 class="font-semibold">Guía para imágenes</h4>
+            <p class="mt-2 text-sm text-slate-600">Cómo analizar metadatos, hacer búsqueda inversa y detectar manipulación.</p>
+            <a class="mt-4 inline-block text-sm text-indigo-600 font-medium" href="https://www.freepik.com" target="_blank">Ver recursos visuales</a>
+          </div>
+
+          <div class="p-5 rounded-xl bg-white shadow">
+            <h4 class="font-semibold">Plantillas de proyecto</h4>
+            <p class="mt-2 text-sm text-slate-600">Formatos para describir tu idea, plan de trabajo y cómo medir impacto local.</p>
+            <a class="mt-4 inline-block text-sm text-indigo-600 font-medium" href="#contacto">Pedir plantillas</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 5: FAQ / PREGUNTAS FRECUENTES -->
+    <section id="faq" class="py-16">
+      <div class="max-w-4xl mx-auto px-6">
+        <h2 class="text-3xl font-bold text-center">Preguntas frecuentes</h2>
+        <div class="mt-8 space-y-4">
+          <details class="p-4 rounded-lg border bg-white">
+            <summary class="font-semibold cursor-pointer">¿Es necesario tener conocimientos técnicos?</summary>
+            <div class="mt-2 text-sm text-slate-600">No. Todos los talleres son accesibles; hay sesiones intro y avanzadas para quienes quieran profundizar.</div>
+          </details>
+
+          <details class="p-4 rounded-lg border bg-white">
+            <summary class="font-semibold cursor-pointer">¿Dónde se realizan los talleres?</summary>
+            <div class="mt-2 text-sm text-slate-600">Colaboramos con centros culturales y espacios juveniles en varios distritos de Madrid. Fecha y lugar se anuncian en cada convocatoria.</div>
+          </details>
+
+          <details class="p-4 rounded-lg border bg-white">
+            <summary class="font-semibold cursor-pointer">¿Puedo participar si no vivo en Madrid?</summary>
+            <div class="mt-2 text-sm text-slate-600">La iniciativa está enfocada en Madrid, pero ofrecemos algunos recursos y sesiones en línea abiertas a quien quiera aprender.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER / CONTACTO -->
+    <footer id="contacto" class="py-12 bg-gradient-to-t from-white to-slate-50 border-t">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+          <div>
+            <h3 class="text-lg font-semibold">ONFIRMA+</h3>
+            <p class="mt-2 text-sm text-slate-600">Talleres y comunidad para jóvenes de Madrid que quieren usar la IA para el bien común.</p>
+            <div class="mt-4 text-sm">
+              Email: <a class="font-medium text-indigo-600" href="mailto:info@onfirma+.com">info@onfirma+.com</a>
+            </div>
+          </div>
+
+          <div>
+            <h4 class="text-sm font-semibold">Enlaces rápidos</h4>
+            <ul class="mt-3 text-sm text-slate-600 space-y-2">
+              <li><a href="#como-funciona" class="hover:text-indigo-600">Cómo funciona</a></li>
+              <li><a href="#beneficios" class="hover:text-indigo-600">Beneficios</a></li>
+              <li><a href="#recursos" class="hover:text-indigo-600">Recursos</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="text-sm font-semibold">Síguenos</h4>
+            <div class="mt-3 flex items-center gap-3">
+              <a class="p-2 rounded-md hover:bg-slate-100" href="#" aria-label="Twitter">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-slate-600" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3c-.6.3-1.2.5-1.9.6.7-.4 1.2-1 1.5-1.7-.7.4-1.5.7-2.3.9C15 2 14 2 13 2c-2 0-3.6 1.7-3.6 3.8 0 .3 0 .6.1.9C6.9 6.6 4.1 5 2.3 2.8c-.4.7-.7 1.5-.7 2.3 0 1.3.7 2.6 1.8 3.3-.6 0-1.2-.2-1.7-.4v.1c0 2.1 1.4 3.9 3.2 4.3-.4.1-.8.1-1.2.1-.3 0-.5 0-.8-.1.5 1.6 2 2.8 3.8 2.8C7 18 5.4 18.9 3.7 18.9c-.2 0-.5 0-.7 0 1.8 1.1 4 1.7 6.3 1.7 7.6 0 11.7-6.4 11.7-11.9v-.5c.8-.6 1.5-1.3 2-2.1-.7.3-1.5.5-2.3.6z"/></svg>
+              </a>
+              <a class="p-2 rounded-md hover:bg-slate-100" href="#" aria-label="Instagram">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-slate-600" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 2 .2 2.5.4.6.2 1 .5 1.5 1  .5.5.8.9 1 1.5.1.5.3 1.3.4 2.5.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.2 2-.4 2.5-.2.6-.5 1-1 1.5-.5.5-.9.8-1.5 1-.5.1-1.3.3-2.5.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-2-.2-2.5-.4-.6-.2-1-.5-1.5-1-.5-.5-.8-.9-1-1.5-.1-.5-.3-1.3-.4-2.5C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.2-2 .4-2.5.2-.6.5-1 1-1.5.5-.5.9-.8 1.5-1 .5-.1 1.3-.3 2.5-.4C8.4 2.2 8.8 2.2 12 2.2m0-2.2C8.7 0 8.3 0 7 .1 5.7.2 4.8.4 4 .8 3.1 1.1 2.3 1.6 1.6 2.3 1 2.9.6 3.7.3 4.6 0 5.4 0 6.3 0 7.6v8.8C0 17.7 0 18.6.3 19.4c.3.9.7 1.7 1.3 2.3.7.7 1.5 1.2 2.4 1.5.8.3 1.7.5 2.9.6 1.3.1 1.7.1 5 .1s3.6 0 5-.1c1.2-.1 2.1-.3 2.9-.6.9-.3 1.7-.8 2.4-1.5.6-.6 1-1.4 1.3-2.3.3-.8.3-1.7.3-2.9V7.6c0-1.3 0-2.2-.3-3.1-.3-.9-.7-1.7-1.3-2.3-.7-.7-1.5-1.2-2.4-1.5C19.1.4 18.2.2 17 .1 15.7 0 15.3 0 12 0z"/></svg>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="mt-8 text-xs text-slate-500">
+          © <span id="anio"></span> ONFIRMA+. Proyecto educativo para jóvenes en Madrid.
+        </div>
+      </div>
+    </footer>
+
+  </main>
+
+  <script>
+    // Fecha dinámica en footer
+    document.getElementById('anio').textContent = new Date().getFullYear();
+
+    // Mejora mínima: scroll suave para enlaces internos
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        const href = a.getAttribute('href');
+        if(href.length > 1){
+          e.preventDefault();
+          document.querySelector(href).scrollIntoView({behavior:'smooth', block:'start'});
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
